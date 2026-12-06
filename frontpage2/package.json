@@ -55,7 +55,7 @@
     "ws": "^8.23.0",
     "@intlify/shared": "^11.4.22",
     "@vue/server-renderer": "^3.5.42",
-    "glob": "^14.0.2",
+    "glob": "^14.0.6",
     "path-to-regexp": "^6.3.0",
     "rollup": "^4.59.0",
     "source-map-js": "^1.2.2",
